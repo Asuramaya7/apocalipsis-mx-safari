@@ -1,0 +1,64 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Apocalipsis MX"><meta name="theme-color" content="#101827"><link rel="manifest" href="./app.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" href="./icon-192.png">
+<script>
+if('serviceWorker' in navigator && window.isSecureContext && location.protocol!=='file:'){
+ window.addEventListener('DOMContentLoaded',async()=>{
+  const upgrading=!!navigator.serviceWorker.controller;
+  const r=await navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'});
+  const link=document.getElementById('version');
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!upgrading)return;link.textContent='Nueva versión · Abrir';link.onclick=()=>location.reload()});
+  r.update().catch(()=>{});
+ })
+}
+</script>
+<title>Apocalipsis MX • Del Centro a Tetlán</title>
+<style>
+*{box-sizing:border-box;user-select:none;touch-action:none;-webkit-tap-highlight-color:transparent}body{margin:0;background:#111825;color:#fff;overflow:hidden;font:600 calc(3 * var(--vh)) Arial,sans-serif}canvas,#ui,#cover,#hurt{position:absolute;inset:0;width:100%;height:100%}
+#ui,#hurt{pointer-events:none}#hurt{background:radial-gradient(ellipse,transparent 46%,#eb3434);opacity:0}
+#cover{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:calc(5 * var(--vh)) calc(7 * var(--vw));background:linear-gradient(90deg,#081322f5,#091323bb 32%,transparent 79%),linear-gradient(0deg,#0b122374,transparent 60%)}
+#cover.off{display:none}#tag{letter-spacing:calc(.5 * var(--vh));color:#ffc468;font-size:calc(2.35 * var(--vh));border-left: calc(.7 * var(--vh)) solid;padding-left:calc(1.7 * var(--vh))}
+h1{font:1000 italic clamp(30px,calc(10.8 * var(--vh)),calc(10 * var(--vw)))/.94 Arial,sans-serif;letter-spacing:-calc(.58 * var(--vh));margin:calc(4 * var(--vh)) 0 calc(2 * var(--vh));text-shadow:0 calc(.5 * var(--vh)) calc(2 * var(--vh)) #040c18}
+em{color:#ffb745}#sub{font-size:calc(4.2 * var(--vh));letter-spacing:-calc(.1 * var(--vh))}p{font:400 calc(3 * var(--vh))/1.45 Arial;color:#e3e8f2;margin:calc(2.4 * var(--vh)) 0 calc(4 * var(--vh));max-width:calc(46 * var(--vw))}
+button{border:0;background:#ffb745;color:#151a22;font:900 calc(3 * var(--vh)) Arial;letter-spacing:calc(.22 * var(--vh));padding:calc(2.7 * var(--vh)) calc(5 * var(--vh));cursor:pointer;clip-path:polygon(0 0,100% 0,94% 100%,0 100%)}button:active{background:white}small{margin-top:calc(3 * var(--vh));color:#d1dae6;font:500 calc(2.3 * var(--vh)) Arial}
+#portrait{display:none}@media(orientation:portrait){#portrait{display:grid;place-items:center;position:fixed;inset:0;background:#0c1628;font-size:calc(5 * var(--vw))}}
+#journal:not([hidden]){display:flex;align-items:center;justify-content:center;position:absolute;inset:0;background:#08101cf7;color:#f5f2e9;gap:calc(4 * var(--vw))}#atlas{position:static;width:calc(78 * var(--vh));height:calc(78 * var(--vh));max-width:calc(46 * var(--vw));max-height:calc(46 * var(--vw));border:1px solid #ffa44388}aside{width:calc(41 * var(--vw))}#jobs{counter-reset:job}.job{counter-increment:job;display:block;width:100%;text-align:left;clip-path:none;padding:calc(1.6 * var(--vh)) calc(2 * var(--vh));color:white;font-size:calc(2.85 * var(--vh));background:#1e3044;letter-spacing:0;margin:calc(1 * var(--vh)) 0}.job:before{content:counter(job) '   ';color:#ffbc59}.job span{display:block;color:#c4cbd5;font:400 calc(2.45 * var(--vh)) Arial;margin-top:calc(.6 * var(--vh))}.chosen{box-shadow:inset calc(.7 * var(--vh)) 0 #ffbf51;background:#334152}.done{color:#54dabd}#stat{font-size:calc(2.8 * var(--vh));color:#ffbc59}#return{padding:calc(2 * var(--vh)) calc(4 * var(--vh));font-size:calc(2.4 * var(--vh))}#keys{max-width:calc(52 * var(--vw))}#go{font-size:calc(2.6 * var(--vh))}
+#alternate,#repair{display:block;margin-top:calc(1.4 * var(--vh));background:#24394b;color:#8fffe6;border-left:3px solid #54debc;font-size:calc(2.42 * var(--vh));padding:calc(1.8 * var(--vh)) calc(3 * var(--vh))}#alternate[hidden],#repair[hidden]{display:none}#repair:disabled{opacity:.52}#cover{padding:calc(2 * var(--vh)) calc(7 * var(--vw))}h1{font-size:calc(8.8 * var(--vh));margin:calc(2.7 * var(--vh)) 0}p{margin:calc(2 * var(--vh)) 0 calc(3 * var(--vh))}#go{padding:calc(2.2 * var(--vh)) calc(4 * var(--vh))}#keys{font-size:calc(2.22 * var(--vh))}#gm{display:inline-block;color:#8ddcd2;font:600 calc(2.45 * var(--vh)) Arial;margin-left:calc(1.5 * var(--vh))}#credit{position:absolute;bottom:calc(1 * var(--vh));left:50%;transform:translateX(-50%);font:calc(2.15 * var(--vh)) Arial;color:#fff}#credit a{color:#a7d2fc}
+#author{font:bold calc(2.95 * var(--vh)) Arial;color:#ffcb78;letter-spacing:calc(.18 * var(--vh));margin:0 0 calc(2 * var(--vh))}#cover:not(.intro) #author{display:none}#atlasWrap{display:flex;align-items:center;flex-direction:column;gap:calc(1 * var(--vh))}#atlas{width:calc(73 * var(--vh));height:calc(73 * var(--vh))}#zone{font-size:calc(2.35 * var(--vh));padding:calc(1.6 * var(--vh)) calc(4 * var(--vh));background:#54dec4;color:#051c2a}.job{font-size:calc(2.37 * var(--vh));padding:calc(.83 * var(--vh)) calc(1.6 * var(--vh));margin:calc(.55 * var(--vh)) 0}.job span{font-size:calc(2.05 * var(--vh));margin-top:calc(.24 * var(--vh))}#stat{font-size:calc(2.46 * var(--vh))}#gm{font-size:calc(2.1 * var(--vh))}#return{font-size:calc(2.25 * var(--vh));padding:calc(1.6 * var(--vh)) calc(2 * var(--vh))}
+#trader{position:absolute;right:calc(5 * var(--vw));top:calc(14 * var(--vh));width:calc(34 * var(--vw));background:#081221f5;padding:calc(3 * var(--vh));border-top:3px solid #6fecc7;color:#ffcc71}#trader button{display:block;width:100%;font-size:calc(2.8 * var(--vh));padding:calc(2.1 * var(--vh));margin:calc(1.5 * var(--vh)) 0;background:#214054;color:white;text-align:left}#trader button:disabled{opacity:.5}#trader small{font-size:calc(2.4 * var(--vh));color:#98dfda}#cover:has(#trader:not([hidden])) p{max-width:calc(44 * var(--vw))}
+#trader{width:calc(39 * var(--vw));right:calc(3 * var(--vw));top:calc(13 * var(--vh));padding:calc(2.8 * var(--vh))}#trader div{display:grid;grid-template-columns:1fr 1fr;gap:calc(1.4 * var(--vh));margin:calc(2.3 * var(--vh)) 0}#trader button{margin:0;font-size:calc(2.52 * var(--vh));padding:calc(1.5 * var(--vh)) calc(1 * var(--vh));min-height:calc(9.7 * var(--vh));text-align:center}#trader button:enabled{color:#98fbe6;border-bottom:2px solid #31d3ab}#trader small{font-size:calc(2.5 * var(--vh))}
+#trader{top:calc(6 * var(--vh))}#trader button{min-height:calc(8.6 * var(--vh))}#trader .ship,#trader .heli{grid-column:1 / -1;font-size:calc(2.7 * var(--vh));opacity:1;min-height:calc(7.7 * var(--vh))}
+#trader .ship{background:#193353;color:#9cebff}#trader .heli{background:#453627;color:#ffca6e}
+#trader button.ship:disabled,#trader button.heli:disabled{opacity:.88;border-left:3px solid #e8ad48;color:#ffe5ae}
+#trader{top:calc(4 * var(--vh));width:calc(42 * var(--vw))}#trader div{gap:calc(1.1 * var(--vh))}#trader small{display:block;margin-top:calc(1 * var(--vh))}
+#cover:has(#trader:not([hidden])) #version{display:none}
+#restart16{position:absolute;right:calc(3 * var(--vw));bottom:calc(14 * var(--vh));color:#ffd2b4;background:#301d21ed;font-size:calc(2.55 * var(--vh));padding:calc(1.9 * var(--vh)) calc(3 * var(--vh));letter-spacing:calc(.04 * var(--vh));clip-path:none;border:1px solid #cf755e;border-radius:5px}
+#cover:has(#trader:not([hidden])) #stats16,#restart16[hidden]{display:none}
+dialog::backdrop{background:#030810c9}#confirm16{width:min(calc(78 * var(--vw)),530px);max-height:calc(94 * var(--vh));border:1px solid #e18f60;border-radius:12px;color:white;background:#101f2d;padding:calc(5 * var(--vh));font:clamp(13px,calc(3.4 * var(--vh)),18px)/1.4 Arial}
+#confirm16 p{color:#d8e3e8;max-width:100%;margin:calc(3 * var(--vh)) 0;font:inherit}
+#confirm16 button{font-size:clamp(12px,calc(3 * var(--vh)),17px);padding:calc(2.4 * var(--vh)) calc(3 * var(--vh));border-radius:6px;clip-path:none;letter-spacing:0}
+#cancel16{background:#315062;color:white}#remove16{background:#ff996e}
+
+:root{--vh:1vh;--vw:1vw;--top:env(safe-area-inset-top,0px);--bottom:env(safe-area-inset-bottom,0px);--left:env(safe-area-inset-left,0px);--right:env(safe-area-inset-right,0px)}
+html,body{width:100%;height:100%;overflow:hidden;overscroll-behavior:none;-webkit-text-size-adjust:100%}
+body{position:absolute}
+#ui,#cover,#journal:not([hidden]){inset:auto;left:var(--left);top:var(--top);width:calc(100 * var(--vw));height:calc(100 * var(--vh))}
+#safeProbe{position:fixed;visibility:hidden;pointer-events:none;padding:var(--top) var(--right) var(--bottom) var(--left)}
+#portrait{z-index:100;display:none;background:radial-gradient(ellipse at 50% 42%,#20334a,#08101d);font-size:clamp(17px,4vw,24px);text-align:center}
+html.vertical #portrait{display:grid;align-content:center;gap:20px}
+#portrait strong{color:#ffb745;letter-spacing:.12em}
+#portrait svg{width:80px;height:80px}
+dialog{margin:auto}dialog,dialog *{touch-action:pan-y}
+#trader,#journal aside{max-height:calc(93 * var(--vh));overflow-y:auto;touch-action:pan-y}
+#trader *,#journal aside *{touch-action:pan-y}
+#trader button{line-height:1.1}
+@media(max-height:340px) and (orientation:landscape){
+ #keys{display:none} #go,#alternate,#repair,#restart16,#stats16,#version{min-height:28px}
+ #cover #title{margin:calc(1.6 * var(--vh)) 0}
+ #restart16{bottom:calc(17 * var(--vh))}
+}
+</style>
+<div id="safeProbe"></div><canvas id="view"></canvas><div id="hurt"></div><canvas id="ui"></canvas>
+<div id="cover" class="intro"><button id="restart16">Reiniciar progreso a 0</button><a id="version" style="position:absolute;right:calc(3 * var(--vw));top:calc(4 * var(--vh));font:bold calc(2.45 * var(--vh)) Arial;color:#98fce5;background:#0d2334dd;padding:calc(2 * var(--vh));text-decoration:none" href="./">0.17 · Actualizar</a><div id="tag">GUADALAJARA &nbsp; / &nbsp; CENTRO HISTÓRICO</div><h1 id="title">APOCALIPSIS<br><em>MX</em></h1><div id="author">Autor: Mario Nuño<small style="display:block;font:normal max(10px,calc(2.35 * var(--vh))) Arial;letter-spacing:0;color:#eee;margin-top:calc(.7 * var(--vh))">Todos los derechos musicales a Santa Grifa</small></div><div id="sub">Del Centro a Tetlán</div><p id="desc">Sigue la línea verde hasta tu casa en Tetlán. Busca las armerías junto a las estaciones del tren.</p><button id="go">MUNDO ABIERTO ▶</button><button id="alternate">SOBREVIVENCIA A LLEGAR A CASA</button><button hidden id="repair">REPARAR</button><small id="keys"></small></div>
+<dialog id="confirm16"><strong>¿Reiniciar progreso a 0?</strong><p>Se borrarán tu nivel, dinero, misiones, bajas, equipo y vehículos en este dispositivo. No se puede deshacer. Las estadísticas compartidas se conservan.</p><button id="cancel16" autofocus>Cancelar</button> <button id="remove16">Sí, borrar mi partida</button><div id="resetError"></div></dialog><div id="portrait"><strong>APOCALIPSIS MX</strong><svg aria-hidden="true" viewBox="0 0 80 80" fill="none" stroke="#80ead9" stroke-width="4"><rect x="12" y="24" width="56" height="32" rx="6" transform="rotate(-32 40 40)"/><path d="M10 22Q22 1 42 6M32 1l11 5-8 9M70 58Q58 79 38 74M48 79l-11-5 8-9"/></svg><span>Gira el teléfono para jugar</span></div>
+<div id="journal" hidden><div id="atlasWrap"><canvas width="500" height="500" id="atlas"></canvas><button id="zone">CENTRO ›</button></div><aside><div id="stat"></div><div id="jobs"></div><button id="return">VOLVER AL JUEGO</button><a id="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Teatro%20Degollado%20Guadalajara">Teatro en Google Maps ↗</a></aside><div id="credit">Calles adaptadas · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL 1.0</div></div>
+<script src="three.min.js"></script><script src="mx-5a5e47b6e8df70.js"></script></html>
