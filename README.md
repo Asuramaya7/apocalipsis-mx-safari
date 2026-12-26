@@ -18,3 +18,5 @@ Las estadísticas son opcionales. Si las activas, el autor recibe en Firebase un
 ## Distribución
 
 Este repositorio contiene la versión jugable. © Mario Nuño. El código original del juego se mantiene en privado. La licencia MIT del archivo LICENSE se aplica a Three.js. Consulta los créditos para conocer las condiciones de los datos de OpenStreetMap y los recursos de terceros.
+
+En la versión 0.18, derrota a La Plaza para continuar al parque Luis Quintanar. Para conseguir el traje de ajolote, comparte tu código con tres amigos. Cada uno debe abrir el juego instalado y validar el código desde Compartir con amigos. Esta función opcional usa un identificador anónimo de Firebase por instalación.
