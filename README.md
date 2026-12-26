@@ -19,4 +19,6 @@ Las estadísticas son opcionales. Si las activas, el autor recibe en Firebase un
 
 Este repositorio contiene la versión jugable. © Mario Nuño. El código original del juego se mantiene en privado. La licencia MIT del archivo LICENSE se aplica a Three.js. Consulta los créditos para conocer las condiciones de los datos de OpenStreetMap y los recursos de terceros.
 
-En la versión 0.19, derrota a La Plaza para continuar al parque Luis Quintanar. Acércate a los lagos a pie para conocer a Lucía y llegar al Motel Río Nilo. Para conseguir uno de los cuatro trajes de Teletuvi al azar, comparte tu código con tres amigos. Cada uno debe abrir el juego instalado y validar el código desde Compartir con amigos. Esta función opcional usa un identificador anónimo de Firebase por instalación.
+En la versión 0.20, derrota a La Plaza para continuar al parque Luis Quintanar. Acércate a los lagos a pie para conocer a Alizee y llegar al Motel Río Nilo. Para conseguir uno de los cuatro trajes de Teletuvi al azar, comparte tu código con tres amigos. Cada uno debe abrir el juego instalado y validar el código desde Compartir con amigos. Esta función opcional usa un identificador anónimo de Firebase por instalación.
+
+En la versión 0.20 busca una A en Malecón para comprar armamento especial. Las dos G indican dónde cargar gasolina. Después de vencer a La Plaza, las partidas guardadas se reanudan en San Andrés.
