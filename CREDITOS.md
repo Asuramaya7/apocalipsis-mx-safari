@@ -1,5 +1,9 @@
 # Créditos y datos
 
+**Noche tapatía** es una pieza instrumental creada para Apocalipsis MX con Sound de OpenAI. La mezcla incorpora percusión adicional y la sirena del juego.
+
+Los Teletukis son cuatro trajes modelados en el juego con máscaras de fauna, chalecos y grecas.
+
 Las calles proceden de © OpenStreetMap contributors y están disponibles bajo la Open Database License 1.0. https://www.openstreetmap.org/copyright · https://opendatacommons.org/licenses/odbl/1-0/
 
 La base de datos de calles adaptada se distribuye en calles-ODbL.json bajo la misma ODbL 1.0. Cada fila contiene x inicial, avance inicial, x final, avance final y nombre. El origen se desplazó y la proyección se giró y comprimió para el juego. Los nombres se abreviaron. Los tramos se filtraron por el tipo de vía y el área visible. El juego distribuido contiene una copia idéntica de estos datos. Área original https://api.openstreetmap.org/api/0.6/map.json?bbox=-103.3506,20.6741,-103.3415,20.6815
