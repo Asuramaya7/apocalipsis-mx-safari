@@ -1,6 +1,6 @@
 # Créditos y datos
 
-**Noche tapatía** es una pieza instrumental creada para Apocalipsis MX con Sound de OpenAI. La mezcla incorpora percusión adicional y la sirena del juego.
+**Pulso de la Calzada** es una pieza instrumental creada para Apocalipsis MX con Sound de OpenAI. Combina guitarra de cuerdas de nailon, requinto y percusión urbana. Incluye dos avisos de barco a volumen bajo. La sirena policial solo suena durante la persecución de Aliseet.
 
 Los Teletukis son cuatro trajes modelados en el juego con máscaras de fauna, chalecos y grecas.
 
