@@ -78,9 +78,39 @@ dialog{margin:auto}dialog,dialog *{touch-action:pan-y}
 #team29 button{padding:.9em .65em;margin:1px}
 #voice29{background:#734151!important}
 #start29,#match29,#publish29{background:#ffba58;color:#101827}
-.job.services34{color:#a0ffdb;background:#10514e}.job.services34:active{background:#14676b}.job.services34:before{content:none;counter-increment:none}.job.services34{counter-increment:none}.job:active{background:#305776}#atlas{cursor:pointer}#cover:not(.intro) #news35{display:none}#news35{position:absolute;left:3%;top:4%;padding:1.6vh 2.5vh;border:1px solid #78dece69;border-radius:6px;color:#98fce5;font:bold max(11px,2.5vh) Arial;background:#0d2334dd;text-decoration:none}</style>
+.job.services34{color:#a0ffdb;background:#10514e}.job.services34:active{background:#14676b}.job.services34:before{content:none;counter-increment:none}.job.services34{counter-increment:none}.job:active{background:#305776}#atlas{cursor:pointer}#cover:not(.intro) #news35{display:none}#news35{position:absolute;left:3%;top:4%;padding:1.6vh 2.5vh;border:1px solid #78dece69;border-radius:6px;color:#98fce5;font:bold max(11px,2.5vh) Arial;background:#0d2334dd;text-decoration:none}#cover.intro #title,.shopping36 #title{font-family:Arial,sans-serif;font-style:italic;font-weight:1000;letter-spacing:-.035em;line-height:.95;color:#fff7e5;text-shadow:0 .07em #14202c,0 2px 15px black}
+#cover.intro #title em{color:#ffc15b}
+#cover.intro #tag,#cover.intro #sub{font-weight:800;color:#a5ffe9;text-shadow:0 2px 5px #000}
+#cover.shopping36{padding-left:4vw;background:linear-gradient(90deg,#05111efc,#091b29a6)}
+#cover.shopping36>:is(#tag,#stats16,#version,#inviteBtn,#parkResume,#author){display:none}
+#cover.shopping36 #title{font-size:min(5vw,9vh);max-width:31vw;margin:2vh 0}
+#cover.shopping36 #sub,#cover.shopping36 #desc{max-width:29vw;font-size:clamp(12px,3.4vh,20px);line-height:1.3}
+#cover.shopping36 #title:before{content:'';display:block;width:15vh;height:15vh;margin-bottom:2vh;background:url(insignia36.png) center/contain no-repeat}
+#trader.catalog36:not([hidden]){display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;width:60vw;height:92vh;top:4vh;right:3vw;padding:2vh 1.5vw;box-sizing:border-box;overflow:hidden;background:linear-gradient(140deg,#152c39,#06131f 68%);border:1px solid #56747a;border-top:3px solid #ffc16a;border-radius:10px;box-shadow:0 8px 26px #030914aa}
+#trader.catalog36 strong{font:bold clamp(13px,3.8vh,23px) Arial;color:#ffe2a1}
+#trader.catalog36 div{overflow-y:auto;overscroll-behavior:contain;align-content:start;margin:1vh 0;gap:1.2vh;padding-right:4px;grid-template-columns:repeat(2,minmax(0,1fr));scrollbar-color:#70dfc2 #0e1e29}
+#trader.catalog36 h3{font:800 clamp(11px,3vh,18px) Arial;letter-spacing:.13em;text-transform:uppercase;color:#89efd9;grid-column:1/-1;margin:1vh 0 .3vh;display:flex;align-items:center;gap:1em}
+#trader.catalog36 h3:after{content:'';height:1px;flex:1;background:#35606c}
+#trader.catalog36 div button{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:3px 6px;clip-path:none;border-radius:6px;padding:1.65vh 1.2vw;letter-spacing:0;text-align:left;opacity:1;background:#1d384a;color:white;border:1px solid #386073;min-height:clamp(40px,11vh,72px);font:bold clamp(14px,3.9vh,23px)/1.13 Arial;overflow-wrap:anywhere}
+#trader.catalog36 div button b{color:#ffda89;font:bold clamp(12px,3.3vh,19px)/1.16 Arial}
+#trader.catalog36 div button:disabled{background:#162938;color:#d3dfe7;border-color:#2a4554}
+#trader.catalog36 div button:enabled{border-left:3px solid #56edc4}
+#trader.catalog36 div button.shine36{background:linear-gradient(110deg,#512f68,#163c59);border-color:#bc92e9}
+#trader.catalog36 button.more36,.onlineMore36{color:#071826;background:#ffc567;border:none;text-align:center;clip-path:none;font:bold clamp(13px,3.5vh,19px) Arial;letter-spacing:.02em;border-radius:6px;padding:1.25vh;min-height:0}
+#trader .more36[hidden],#trader:not(.catalog36) .more36{display:none}
+#trader.catalog36 small{font:clamp(11px,2.95vh,16px)/1.18 Arial;color:#bcd5db}
+.onlineMore36{position:sticky;bottom:0;cursor:pointer}
+.mxDialog button{font-size:clamp(14px,3.7vh,20px)}
+#cover.shopping36 p,#cover.shopping36 #desc,#cover.shopping36 #sub{width:29vw!important;max-width:29vw!important;white-space:normal;overflow-wrap:anywhere}
+#trader.catalog36 div{grid-auto-rows:max-content}
+#trader.catalog36 div button{display:block;height:auto;white-space:normal}
+#trader.catalog36 div button b{display:inline-block;margin-left:.5em;vertical-align:middle}
+#trader.catalog36 div button.ammo24 b,#trader.catalog36 div button.ship b,#trader.catalog36 div button.heli b{float:right}
+#trader.catalog36 div button:active{background:#235669}
+#cover.intro #desc{font-size:clamp(12px,3vh,18px)}
+</style>
 <div id="safeProbe"></div><canvas id="view"></canvas><div id="hurt"></div><canvas id="ui"></canvas>
-<div id="cover" class="intro"><button id="parkResume" hidden>CONTINUAR EN TETLÁN</button><button id="inviteBtn">COMPARTIR CON AMIGOS<br>Y GANA DISFRAZ</button><button id="restart16">Reiniciar progreso a 0</button><a id="version" style="position:absolute;right:calc(3 * var(--vw));top:calc(4 * var(--vh));font:bold calc(2.45 * var(--vh)) Arial;color:#98fce5;background:#0d2334dd;padding:calc(2 * var(--vh));text-decoration:none" href="./">0.35 · Actualizar</a><div id="tag">GUADALAJARA &nbsp; / &nbsp; CENTRO HISTÓRICO</div><h1 id="title">APOCALIPSIS<br><em>MX</em></h1><div id="author">Autor: Mario Nuño<small style="display:block;font:normal max(10px,calc(2.35 * var(--vh))) Arial;letter-spacing:0;color:#eee;margin-top:calc(.7 * var(--vh))">Música original · Pulso de la Calzada</small></div><div id="sub">Del Centro a Tetlán</div><p id="desc">Sigue la línea verde hasta tu casa en Tetlán. A marca las armerías y G las gasolineras.</p><button id="go">MUNDO ABIERTO ▶</button><button id="alternate">SOBREVIVENCIA A LLEGAR A CASA</button><button hidden id="repair">REPARAR</button><small id="keys"></small></div>
+<div id="cover" class="intro"><button id="parkResume" hidden>CONTINUAR EN TETLÁN</button><button id="inviteBtn">COMPARTIR CON AMIGOS<br>Y GANA DISFRAZ</button><button id="restart16">Reiniciar progreso a 0</button><a id="version" style="position:absolute;right:calc(3 * var(--vw));top:calc(4 * var(--vh));font:bold calc(2.45 * var(--vh)) Arial;color:#98fce5;background:#0d2334dd;padding:calc(2 * var(--vh));text-decoration:none" href="./">0.36 · Actualizar</a><div id="tag">GUADALAJARA &nbsp; / &nbsp; CENTRO HISTÓRICO</div><h1 id="title">APOCALIPSIS<br><em>MX</em></h1><div id="author">Autor: Mario Nuño<small style="display:block;font:normal max(10px,calc(2.35 * var(--vh))) Arial;letter-spacing:0;color:#eee;margin-top:calc(.7 * var(--vh))">Música original · Pulso de la Calzada</small></div><div id="sub">Del Centro a Tetlán</div><p id="desc">Sigue la línea verde hasta tu casa en Tetlán. A marca las armerías y G las gasolineras.</p><button id="go">MUNDO ABIERTO ▶</button><button id="alternate">SOBREVIVENCIA A LLEGAR A CASA</button><button hidden id="repair">REPARAR</button><small id="keys"></small></div>
 <dialog id="confirm16"><strong>¿Reiniciar progreso a 0?</strong><p>Se borrarán tu nivel, dinero, misiones, bajas, equipo y vehículos en este dispositivo. No se puede deshacer. Las estadísticas compartidas se conservan.</p><button id="cancel16" autofocus>Cancelar</button> <button id="remove16">Sí, borrar mi partida</button><div id="resetError"></div></dialog><div id="portrait"><strong>APOCALIPSIS MX</strong><svg aria-hidden="true" viewBox="0 0 80 80" fill="none" stroke="#80ead9" stroke-width="4"><rect x="12" y="24" width="56" height="32" rx="6" transform="rotate(-32 40 40)"/><path d="M10 22Q22 1 42 6M32 1l11 5-8 9M70 58Q58 79 38 74M48 79l-11-5 8-9"/></svg><span>Gira el teléfono para jugar</span></div>
 <div id="journal" hidden><div id="atlasWrap"><canvas width="500" height="500" id="atlas"></canvas><button id="zone">CENTRO ›</button></div><aside><div id="stat"></div><div id="jobs"></div><button id="return">VOLVER AL JUEGO</button><a id="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Teatro%20Degollado%20Guadalajara">Teatro en Google Maps ↗</a></aside><div id="credit">Calles adaptadas · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL 1.0</div></div>
-<script src="three.min.js"></script><script src="mx-f6d9de56eaeab3.js"></script></html>
+<script src="three.min.js"></script><script src="mx-0673c538c86cd7.js"></script></html>
