@@ -1,6 +1,6 @@
 # Créditos y datos
 
-**Noche en fuga** es una pieza instrumental creada para Apocalipsis MX con Sound de OpenAI. Combina guitarra y percusión urbana. Las ambulancias y patrullas pasan ocasionalmente. La sirena de persecución se mantiene durante la huida de Alizee.
+**Noche en fuga** es una pieza instrumental creada para Apocalipsis MX con Sound de OpenAI. Combina guitarra y percusión urbana. Las ambulancias y patrullas pasan ocasionalmente. La sirena de persecución se mantiene durante la huida de Aliseet.
 
 Materiales adaptados de Poly Haven [asfalto](https://polyhaven.com/a/asphalt_02) y [concreto](https://polyhaven.com/a/concrete_wall_004), y [azulejo de ambientCG](https://ambientcg.com/view?id=Tiles074). Referencia del mercado en la [guía arquitectónica de Jalisco](https://sc.jalisco.gob.mx/sites/sc.jalisco.gob.mx/files/guia_arquitectonica1.pdf#page=46).
 
